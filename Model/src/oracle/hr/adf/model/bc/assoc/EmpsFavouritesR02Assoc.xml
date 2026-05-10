@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="windows-1256" ?>
+<!DOCTYPE Association SYSTEM "jbo_03_01.dtd">
+<!---->
+<Association
+  xmlns="http://xmlns.oracle.com/bc4j"
+  Name="EmpsFavouritesR02Assoc"
+  Version="12.1.3.10.8"
+  InheritPersonalization="merge">
+  <DesignTime>
+    <Attr Name="_isCodegen" Value="true"/>
+  </DesignTime>
+  <AssociationEnd
+    Name="Favourites"
+    Cardinality="1"
+    Source="true"
+    Owner="oracle.hr.adf.model.bc.entity.FavouritesEO">
+    <DesignTime>
+      <Attr Name="_aggregation" Value="0"/>
+      <Attr Name="_finderName" Value="Favourites"/>
+      <Attr Name="_foreignKey" Value="oracle.hr.adf.model.bc.entity.FavouritesEO.FavouritesPk"/>
+      <Attr Name="_isUpdateable" Value="true"/>
+    </DesignTime>
+    <AttrArray Name="Attributes">
+      <Item Value="oracle.hr.adf.model.bc.entity.FavouritesEO.FavouriteId"/>
+    </AttrArray>
+  </AssociationEnd>
+  <AssociationEnd
+    Name="EmpsFavourites"
+    Cardinality="-1"
+    Owner="oracle.hr.adf.model.bc.entity.EmpsFavouritesEO">
+    <DesignTime>
+      <Attr Name="_aggregation" Value="0"/>
+      <Attr Name="_finderName" Value="EmpsFavourites"/>
+      <Attr Name="_foreignKey" Value="oracle.hr.adf.model.bc.entity.EmpsFavouritesEO.EmpsFavouritesR02"/>
+      <Attr Name="_isUpdateable" Value="true"/>
+    </DesignTime>
+    <AttrArray Name="Attributes">
+      <Item Value="oracle.hr.adf.model.bc.entity.EmpsFavouritesEO.FavId"/>
+    </AttrArray>
+  </AssociationEnd>
+</Association>

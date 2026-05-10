@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="windows-1256" ?>
+<!DOCTYPE ViewLink SYSTEM "jbo_03_01.dtd">
+<!---->
+<ViewLink
+  xmlns="http://xmlns.oracle.com/bc4j"
+  Name="EmpsFavvuLink"
+  Version="12.1.3.10.8"
+  InheritPersonalization="merge"
+  EntityAssociation="oracle.hr.adf.model.bc.assoc.EmpsFavAssoc">
+  <Properties>
+    <SchemaBasedProperties>
+      <LABEL
+        ResId="oracle.hr.adf.model.bc.vulink.EmpsFavvuLink_LABEL"/>
+    </SchemaBasedProperties>
+  </Properties>
+  <ViewLinkDefEnd
+    Name="Employees"
+    Cardinality="1"
+    Source="true"
+    Owner="oracle.hr.adf.model.bc.uiview.EmployeesVO">
+    <DesignTime>
+      <Attr Name="_finderName" Value="Employees"/>
+      <Attr Name="_isUpdateable" Value="true"/>
+    </DesignTime>
+    <AttrArray Name="Attributes">
+      <Item Value="oracle.hr.adf.model.bc.uiview.EmployeesVO.EmployeeId"/>
+    </AttrArray>
+  </ViewLinkDefEnd>
+  <ViewLinkDefEnd
+    Name="EmpsFavourites"
+    Cardinality="-1"
+    Owner="oracle.hr.adf.model.bc.uiview.EmpsFavouritesVO">
+    <DesignTime>
+      <Attr Name="_finderName" Value="EmpsFavourites"/>
+      <Attr Name="_isUpdateable" Value="true"/>
+    </DesignTime>
+    <AttrArray Name="Attributes">
+      <Item Value="oracle.hr.adf.model.bc.uiview.EmpsFavouritesVO.EmpId"/>
+    </AttrArray>
+  </ViewLinkDefEnd>
+  <ResourceBundle>
+    <PropertiesBundle
+      PropertiesFile="oracle.hr.adf.model.ModelBundle"/>
+  </ResourceBundle>
+</ViewLink>

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="windows-1256" ?>
+<!DOCTYPE Entity SYSTEM "jbo_03_01.dtd">
+<!---->
+<Entity
+  xmlns="http://xmlns.oracle.com/bc4j"
+  Name="EmpsFavouritesEO"
+  Version="12.1.3.10.8"
+  InheritPersonalization="merge"
+  DBObjectType="table"
+  DBObjectName="EMPS_FAVOURITES"
+  AliasName="EmpsFavouritesEO"
+  BindingStyle="OracleName">
+  <Attribute
+    Name="EmpFavId"
+    ColumnName="EMP_FAV_ID"
+    SQLType="NUMERIC"
+    Type="oracle.jbo.domain.Number"
+    ColumnType="NUMBER"
+    TableName="EMPS_FAVOURITES"
+    PrimaryKey="true"/>
+  <Attribute
+    Name="EmpId"
+    ColumnName="EMP_ID"
+    SQLType="NUMERIC"
+    Type="oracle.jbo.domain.Number"
+    ColumnType="NUMBER"
+    TableName="EMPS_FAVOURITES"/>
+  <Attribute
+    Name="FavId"
+    ColumnName="FAV_ID"
+    SQLType="NUMERIC"
+    Type="oracle.jbo.domain.Number"
+    ColumnType="NUMBER"
+    TableName="EMPS_FAVOURITES"/>
+  <AccessorAttribute
+    Name="Favourites"
+    Association="oracle.hr.adf.model.bc.assoc.EmpsFavouritesR02Assoc"
+    AssociationEnd="oracle.hr.adf.model.bc.assoc.EmpsFavouritesR02Assoc.Favourites"
+    AssociationOtherEnd="oracle.hr.adf.model.bc.assoc.EmpsFavouritesR02Assoc.EmpsFavourites"
+    Type="oracle.jbo.server.EntityImpl"
+    IsUpdateable="true"/>
+  <AccessorAttribute
+    Name="Employees"
+    Association="oracle.hr.adf.model.bc.assoc.EmpsFavAssoc"
+    AssociationEnd="oracle.hr.adf.model.bc.assoc.EmpsFavAssoc.Employees"
+    AssociationOtherEnd="oracle.hr.adf.model.bc.assoc.EmpsFavAssoc.EmpsFavourites"
+    Type="oracle.jbo.server.EntityImpl"
+    IsUpdateable="true"/>
+  <Key
+    Name="EmpsFavouritesPk"
+    PrimaryKey="true">
+    <DesignTime>
+      <Attr Name="_DBObjectName" Value="EMPS_FAVOURITES_PK"/>
+    </DesignTime>
+    <AttrArray Name="Attributes">
+      <Item Value="oracle.hr.adf.model.bc.entity.EmpsFavouritesEO.EmpFavId"/>
+    </AttrArray>
+  </Key>
+  <Key
+    Name="EmpsFavouritesR01">
+    <DesignTime>
+      <Attr Name="_referencedKey" Value="EMP_EMP_ID_PK"/>
+      <Attr Name="_isForeign" Value="true"/>
+      <Attr Name="_DBObjectName" Value="EMPS_FAVOURITES_R01"/>
+    </DesignTime>
+    <AttrArray Name="Attributes">
+      <Item Value="oracle.hr.adf.model.bc.entity.EmpsFavouritesEO.EmpId"/>
+    </AttrArray>
+  </Key>
+  <Key
+    Name="EmpsFavouritesR02">
+    <DesignTime>
+      <Attr Name="_referencedKey" Value="FAVOURITES_PK"/>
+      <Attr Name="_isForeign" Value="true"/>
+      <Attr Name="_DBObjectName" Value="EMPS_FAVOURITES_R02"/>
+    </DesignTime>
+    <AttrArray Name="Attributes">
+      <Item Value="oracle.hr.adf.model.bc.entity.EmpsFavouritesEO.FavId"/>
+    </AttrArray>
+  </Key>
+  <Key
+    Name="fk_EmpsFavouritesEO">
+    <DesignTime>
+      <Attr Name="_referencedKey" Value="EMP_EMP_ID_PK"/>
+      <Attr Name="_isForeign" Value="true"/>
+      <Attr Name="_DBObjectName" Value="FK_EMPS_FAVOURITES_EO"/>
+    </DesignTime>
+    <AttrArray Name="Attributes">
+      <Item Value="oracle.hr.adf.model.bc.entity.EmpsFavouritesEO.EmpId"/>
+    </AttrArray>
+  </Key>
+</Entity>

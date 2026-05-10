@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<pageDefinition xmlns="http://xmlns.oracle.com/adfm/uimodel" version="12.1.3.10.8" id="TestShuttlePageDef"
+                Package="oracle.hr.adf.view.pageDefs">
+  <parameters/>
+  <executables>
+    <variableIterator id="variables"/>
+    <iterator id="Favourites1Iterator" Binds="Favourites1" DataControl="AppModuleAMDataControl" RangeSize="25"/>
+  </executables>
+  <bindings>
+    <attributeValues IterBinding="Favourites1Iterator" id="FavouriteId">
+      <AttrNames>
+        <Item Value="FavouriteId"/>
+      </AttrNames>
+    </attributeValues>
+    <attributeValues IterBinding="Favourites1Iterator" id="FavouriteName">
+      <AttrNames>
+        <Item Value="FavouriteName"/>
+      </AttrNames>
+    </attributeValues>
+  </bindings>
+</pageDefinition>

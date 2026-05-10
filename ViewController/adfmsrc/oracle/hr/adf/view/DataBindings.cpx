@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Application xmlns="http://xmlns.oracle.com/adfm/application" version="12.1.3.10.8" id="DataBindings"
+             SeparateXMLFiles="false" Package="oracle.hr.adf.view" ClientType="Generic">
+  <pageMap>
+    <page path="/TestBindings.jsf" usageId="oracle_hr_adf_view_TestBindingsPageDef"/>
+    <page path="/TestBindingsProg.jsf" usageId="oracle_hr_adf_view_TestBindingsProgPageDef"/>
+    <page path="/TestEvents.jsf" usageId="oracle_hr_adf_view_TestEventsPageDef"/>
+    <page path="/TestSelectionTable.jsf" usageId="oracle_hr_adf_view_TestSelectionTablePageDef"/>
+    <page path="/TestMultiselection.jsf" usageId="oracle_hr_adf_view_TestMultiselectionPageDef"/>
+    <page path="/TestShuttle.jsf" usageId="oracle_hr_adf_view_TestShuttlePageDef"/>
+  </pageMap>
+  <pageDefinitionUsages>
+    <page id="oracle_hr_adf_view_TestBindingsPageDef" path="oracle.hr.adf.view.pageDefs.TestBindingsPageDef"/>
+    <page id="oracle_hr_adf_view_TestBindingsProgPageDef" path="oracle.hr.adf.view.pageDefs.TestBindingsProgPageDef"/>
+    <page id="oracle_hr_adf_view_TestEventsPageDef" path="oracle.hr.adf.view.pageDefs.TestEventsPageDef"/>
+    <page id="oracle_hr_adf_view_TestSelectionTablePageDef"
+          path="oracle.hr.adf.view.pageDefs.TestSelectionTablePageDef"/>
+    <page id="oracle_hr_adf_view_TestMultiselectionPageDef"
+          path="oracle.hr.adf.view.pageDefs.TestMultiselectionPageDef"/>
+    <page id="oracle_hr_adf_view_TestShuttlePageDef" path="oracle.hr.adf.view.pageDefs.TestShuttlePageDef"/>
+  </pageDefinitionUsages>
+  <dataControlUsages>
+    <BC4JDataControl id="AppModuleAMDataControl" Package="oracle.hr.adf.model.bc.module"
+                     FactoryClass="oracle.adf.model.bc4j.DataControlFactoryImpl" SupportsTransactions="true"
+                     SupportsFindMode="true" SupportsRangesize="true" SupportsResetState="true"
+                     SupportsSortCollection="true" Configuration="AppModuleAMLocal" syncMode="Immediate"
+                     xmlns="http://xmlns.oracle.com/adfm/datacontrol"/>
+  </dataControlUsages>
+</Application>

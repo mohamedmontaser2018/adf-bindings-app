@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="windows-1256" ?>
+<!DOCTYPE Entity SYSTEM "jbo_03_01.dtd">
+<!---->
+<Entity
+  xmlns="http://xmlns.oracle.com/bc4j"
+  Name="FavouritesEO"
+  Version="12.1.3.10.8"
+  InheritPersonalization="merge"
+  DBObjectType="table"
+  DBObjectName="FAVOURITES"
+  AliasName="FavouritesEO"
+  BindingStyle="OracleName">
+  <Attribute
+    Name="FavouriteId"
+    IsNotNull="true"
+    ColumnName="FAVOURITE_ID"
+    SQLType="NUMERIC"
+    Type="oracle.jbo.domain.Number"
+    ColumnType="NUMBER"
+    TableName="FAVOURITES"
+    PrimaryKey="true"/>
+  <Attribute
+    Name="FavouriteName"
+    Precision="100"
+    ColumnName="FAVOURITE_NAME"
+    SQLType="VARCHAR"
+    Type="java.lang.String"
+    ColumnType="VARCHAR2"
+    TableName="FAVOURITES">
+    <DesignTime>
+      <Attr Name="_DisplaySize" Value="100"/>
+    </DesignTime>
+  </Attribute>
+  <AccessorAttribute
+    Name="EmpsFavourites"
+    Association="oracle.hr.adf.model.bc.assoc.EmpsFavouritesR02Assoc"
+    AssociationEnd="oracle.hr.adf.model.bc.assoc.EmpsFavouritesR02Assoc.EmpsFavourites"
+    AssociationOtherEnd="oracle.hr.adf.model.bc.assoc.EmpsFavouritesR02Assoc.Favourites"
+    Type="oracle.jbo.RowIterator"
+    IsUpdateable="false"/>
+  <Key
+    Name="FavouritesPk"
+    PrimaryKey="true">
+    <DesignTime>
+      <Attr Name="_DBObjectName" Value="FAVOURITES_PK"/>
+    </DesignTime>
+    <AttrArray Name="Attributes">
+      <Item Value="oracle.hr.adf.model.bc.entity.FavouritesEO.FavouriteId"/>
+    </AttrArray>
+  </Key>
+</Entity>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="windows-1256" ?>
+<!DOCTYPE ViewObject SYSTEM "jbo_03_01.dtd">
+<!---->
+<ViewObject
+  xmlns="http://xmlns.oracle.com/bc4j"
+  Name="DepartmentsVO"
+  Version="12.1.3.10.8"
+  InheritPersonalization="merge"
+  SelectListFlags="1"
+  FromListFlags="1"
+  WhereFlags="1"
+  BindingStyle="OracleName"
+  CustomQuery="false"
+  SelectAllAttributes="false"
+  PageIterMode="Full">
+  <EntityUsage
+    Name="DepartmentsEO"
+    Entity="oracle.hr.adf.model.bc.entity.DepartmentsEO"/>
+  <ViewAttribute
+    Name="DepartmentId"
+    IsNotNull="true"
+    PrecisionRule="true"
+    EntityAttrName="DepartmentId"
+    EntityUsage="DepartmentsEO"
+    AliasName="DEPARTMENT_ID"/>
+  <ViewAttribute
+    Name="DepartmentName"
+    IsNotNull="true"
+    PrecisionRule="true"
+    EntityAttrName="DepartmentName"
+    EntityUsage="DepartmentsEO"
+    AliasName="DEPARTMENT_NAME"/>
+  <ViewAttribute
+    Name="ManagerId"
+    PrecisionRule="true"
+    EntityAttrName="ManagerId"
+    EntityUsage="DepartmentsEO"
+    AliasName="MANAGER_ID"/>
+  <ViewAttribute
+    Name="LocationId"
+    PrecisionRule="true"
+    EntityAttrName="LocationId"
+    EntityUsage="DepartmentsEO"
+    AliasName="LOCATION_ID"/>
+  <ViewAttribute
+    Name="IsDeleted"
+    PrecisionRule="true"
+    EntityAttrName="IsDeleted"
+    EntityUsage="DepartmentsEO"
+    AliasName="IS_DELETED"/>
+  <ViewAttribute
+    Name="DeptDetails"
+    PrecisionRule="true"
+    EntityAttrName="DeptDetails"
+    EntityUsage="DepartmentsEO"
+    AliasName="DEPT_DETAILS"/>
+  <ViewLinkAccessor
+    Name="Employees"
+    ViewLink="oracle.hr.adf.model.bc.vulink.EmpDeptFkvuLink"
+    Type="oracle.jbo.RowIterator"
+    IsUpdateable="false"/>
+</ViewObject>
