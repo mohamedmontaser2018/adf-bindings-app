@@ -34,3 +34,12 @@ serviceAccount*.json
 *.p12
 *.jks
 *.keystore
+*.class
+classes/
+.data/
+WEB-INF/temp/
+servers/
+.WL_internal/
+deploy/
+*.log
+temp/
